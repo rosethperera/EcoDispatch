@@ -194,14 +194,10 @@ Representative visuals from the prototype are included below.
 
 - `src/ecodispatch/` contains the core simulation package.
 - `dashboard.py` is the Streamlit entry point.
-- `demo.py` is the main portfolio/demo script for quick evaluation.
+- `demo.py` is the main demo script for quick evaluation.
 - `outputs/` is reserved for generated charts and result artifacts.
 - `hardware/` contains prototype hardware integration examples, not production firmware.
-- `docs/` contains architecture notes and screenshot placeholders for GitHub presentation.
-
-## Professional Summary
-
-EcoDispatch demonstrates a practical engineering workflow around energy systems modeling: time-series simulation, dispatch strategy design, KPI analysis, visualization, and lightweight validation. It is appropriate to present as a prototype for carbon-aware data center energy optimization, a simulation platform for evaluating dispatch strategies, or a portfolio project focused on sustainability-oriented systems engineering.
+- `docs/` contains architecture notes and screenshots.
 
 ## Future Improvements
 
@@ -211,13 +207,6 @@ EcoDispatch demonstrates a practical engineering workflow around energy systems 
 - expand validation coverage for energy balance, tariff logic, and battery behavior
 - store dashboard exports and comparison reports automatically in `outputs/`
 - add CI checks for formatting, tests, and static analysis
-- include committed screenshots or a short demo GIF for stronger GitHub presentation
-
-## Resume-Ready Summary
-
-Suggested concise description:
-
-`Built EcoDispatch, a Python simulation prototype for carbon-aware data center energy optimization, modeling dispatch across grid, solar, battery storage, and flexible workloads with a Streamlit dashboard for scenario analysis.`
 
 ## License
 
